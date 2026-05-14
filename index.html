@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A modular cosmic randomizer built with modern JavaScript." />
+  <title>Cosmic Randomizer | Modular Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="hero">
+    <h1 class="hero__title">Cosmic Randomizer</h1>
+    <p class="hero__subtitle">A modular generator powered by modern JavaScript</p>
+    <div class="header-controls">
+      <button id="historyBtn" class="header-btn" aria-label="View history" title="History">📜</button>
+      <button id="favoritesBtn" class="header-btn" aria-label="View favorites" title="Favorites">⭐</button>
+      <button id="exportBtn" class="header-btn" aria-label="Export data" title="Export">📥</button>
+      <button id="settingsBtn" class="header-btn" aria-label="Settings" title="Settings">⚙️</button>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="cardGrid" class="card-grid" aria-label="Generators"></section>
+  </main>
+
+  <footer class="footer">
+    <p>Built with ❤️ using ES6 Modules</p>
+    <p class="footer__stats">
+      Generations: <span id="clickCount" data-stat>0</span>
+    </p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
